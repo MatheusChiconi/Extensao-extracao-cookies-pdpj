@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Extrator de Cookies PDPJ",
+  "version": "1.0.0",
+  "description": "Extensão background-only para extrair cookies de SSO do domínio sso.cloud.pje.jus.br e gerar o arquivo storage_state.json compatível com Playwright ao detectar acesso ao portal PDPJ.",
+  "permissions": [
+    "tabs",
+    "cookies",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://portaldeservicos.pdpj.jus.br/consulta*",
+    "https://sso.cloud.pje.jus.br/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
